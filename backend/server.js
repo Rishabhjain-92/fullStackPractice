@@ -7,6 +7,7 @@ const app = express();
 
 // });
 //get a list of five jokes 
+app.use(express.json());
 
 app.get('/api/jokes',(req,res)=>{
     const jokes = [
